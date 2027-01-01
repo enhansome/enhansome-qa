@@ -93,7 +93,7 @@
             "open_issues": 879,
             "owner": "google-research",
             "repo": "bert",
-            "stars": 40016,
+            "stars": 39987,
             "topics": [
               "google",
               "natural-language-processing",
@@ -120,7 +120,7 @@
             "open_issues": 104,
             "owner": "allenai",
             "repo": "bi-att-flow",
-            "stars": 1544,
+            "stars": 1543,
             "topics": [
               "bidaf",
               "nlp",
@@ -201,7 +201,7 @@
             "open_issues": 9,
             "owner": "hitvoice",
             "repo": "DrQA",
-            "stars": 399,
+            "stars": 397,
             "topics": [
               "drqa",
               "pytorch",
@@ -259,7 +259,7 @@
             "open_issues": 5,
             "owner": "karthikncode",
             "repo": "nlp-datasets",
-            "stars": 917,
+            "stars": 918,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:06.656Z"
@@ -307,7 +307,7 @@
             "open_issues": 3,
             "owner": "google-deepmind",
             "repo": "rc-data",
-            "stars": 1293,
+            "stars": 1291,
             "topics": []
           },
           "first_seen": "2026-08-29T00:00:06.656Z"
@@ -422,7 +422,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T13:03:40.553Z",
+    "last_updated": "2027-01-01T21:41:56.417Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A curated list of the Question Answering (QA)",
